@@ -1,81 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 150" width="880" height="150" role="img" aria-label="Currently working on: Call Me Maybe">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 150" width="880" height="150" role="img" aria-label="Currently working on: Call Me Maybe — an LLM-based project">
   <style>
-    .bg { fill:#f6f7f9; }
-    .dot { fill:#cfd4db; }
-    .stroke { fill:none; stroke:#dde1e6; stroke-width:1; }
-    .cell { fill:#ffffff; stroke:#dde1e6; stroke-width:1; }
     text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
-    .muted { fill:#6a737d; }
-    .fg { fill:#1b1f24; }
-    .accent { fill:#3d8b6e; }
-
-    .blk { fill:#3d8b6e; transform-box: fill-box; transform-origin: center; }
-    .ghost { fill:none; stroke:#cfd4db; stroke-width:1; stroke-dasharray:2 2; }
-    .live { fill:#3d8b6e; animation: pulse 1.6s ease-in-out infinite; }
+    .bg { fill:#f3f6fb; }
+    .dot { fill:#c9d4e5; }
+    .stroke { fill:none; stroke:#d8e1ee; stroke-width:1; }
+    .cell { fill:#ffffff; stroke:#d8e1ee; stroke-width:1; }
+    .muted { fill:#5f6b7c; }
+    .fg { fill:#16202e; }
+    .a1 { fill:#2f6fd6; }
+    .a2 { fill:#1fa5d6; }
+    .ghost { fill:none; stroke-width:1; stroke-dasharray:2 2; }
+    .h { transform-box: fill-box; transform-origin: center; }
+    .live { animation: pulse 1.6s ease-in-out infinite; }
     @keyframes pulse { 50% { opacity:.25; } }
-    @keyframes b0 { 0%,4% { opacity:0; transform:translateY(-10px); } 9%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
-    .b0 { animation: b0 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:1; }
-    @keyframes b1 { 0%,10% { opacity:0; transform:translateY(-10px); } 15%,82% { opacity:0.7; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
-    .b1 { animation: b1 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:0.7; }
-    @keyframes b2 { 0%,16% { opacity:0; transform:translateY(-10px); } 21%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
-    .b2 { animation: b2 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:1; }
-    @keyframes b3 { 0%,22% { opacity:0; transform:translateY(-10px); } 27%,82% { opacity:0.7; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
-    .b3 { animation: b3 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:0.7; }
-    @keyframes b4 { 0%,28% { opacity:0; transform:translateY(-10px); } 33%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
-    .b4 { animation: b4 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:1; }
-    @keyframes b5 { 0%,34% { opacity:0; transform:translateY(-10px); } 39%,82% { opacity:0.7; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
-    .b5 { animation: b5 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:0.7; }
-    @keyframes b6 { 0%,40% { opacity:0; transform:translateY(-10px); } 45%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
-    .b6 { animation: b6 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:1; }
-    @keyframes b7 { 0%,46% { opacity:0; transform:translateY(-10px); } 51%,82% { opacity:0.7; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
-    .b7 { animation: b7 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:0.7; }
-    @keyframes b8 { 0%,52% { opacity:0; transform:translateY(-10px); } 57%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
-    .b8 { animation: b8 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:1; }
+    @keyframes h0 { 0%,4% { opacity:0; transform:translateY(-10px); } 9%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .h0 { animation: h0 4.2s cubic-bezier(.2,.7,.3,1) infinite; }
+    @keyframes h1 { 0%,10% { opacity:0; transform:translateY(-10px); } 15%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .h1 { animation: h1 4.2s cubic-bezier(.2,.7,.3,1) infinite; }
+    @keyframes h2 { 0%,16% { opacity:0; transform:translateY(-10px); } 21%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .h2 { animation: h2 4.2s cubic-bezier(.2,.7,.3,1) infinite; }
+    @keyframes h3 { 0%,22% { opacity:0; transform:translateY(-10px); } 27%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .h3 { animation: h3 4.2s cubic-bezier(.2,.7,.3,1) infinite; }
+    @keyframes h4 { 0%,28% { opacity:0; transform:translateY(-10px); } 33%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .h4 { animation: h4 4.2s cubic-bezier(.2,.7,.3,1) infinite; }
+    @keyframes h5 { 0%,34% { opacity:0; transform:translateY(-10px); } 39%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .h5 { animation: h5 4.2s cubic-bezier(.2,.7,.3,1) infinite; }
+    @keyframes h6 { 0%,40% { opacity:0; transform:translateY(-10px); } 45%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .h6 { animation: h6 4.2s cubic-bezier(.2,.7,.3,1) infinite; }
+    @keyframes h7 { 0%,46% { opacity:0; transform:translateY(-10px); } 51%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .h7 { animation: h7 4.2s cubic-bezier(.2,.7,.3,1) infinite; }
+    @keyframes h8 { 0%,52% { opacity:0; transform:translateY(-10px); } 57%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .h8 { animation: h8 4.2s cubic-bezier(.2,.7,.3,1) infinite; }
 
     @media (prefers-color-scheme: dark) {
-      .bg { fill:#0d1117; }
-      .dot { fill:#262c35; }
-      .stroke { stroke:#30363d; }
-      .cell { fill:#161b22; stroke:#30363d; }
-      .muted { fill:#7d8590; }
-      .fg { fill:#e6edf3; }
-      .accent { fill:#5fbf97; }
-
-      .blk, .live { fill:#5fbf97; }
-      .ghost { stroke:#3a414b; }
-
+      .bg { fill:#0b111c; }
+      .dot { fill:#1e2a3c; }
+      .stroke { fill:none; stroke:#26344a; stroke-width:1; }
+      .cell { fill:#111a28; stroke:#26344a; stroke-width:1; }
+      .muted { fill:#7d8ba1; }
+      .fg { fill:#e3ecf8; }
+      .a1 { fill:#5b9cf5; }
+      .a2 { fill:#5fd0f0; }
     }
   </style>
   <defs>
-    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle class="dot" cx="1.5" cy="1.5" r="1.2"/></pattern>
-    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.6" stop-color="#fff" stop-opacity="0.1"/><stop offset="1" stop-color="#fff" stop-opacity="0.9"/></linearGradient>
-    <mask id="m"><rect width="880" height="150" fill="url(#fade)"/></mask>
+    <pattern id="ngrid" width="22" height="22" patternUnits="userSpaceOnUse"><circle class="dot" cx="1.5" cy="1.5" r="1.2"/></pattern>
+    <linearGradient id="nfade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.6" stop-color="#fff" stop-opacity="0.1"/><stop offset="1" stop-color="#fff" stop-opacity="0.9"/></linearGradient>
+    <mask id="nm"><rect width="880" height="150" fill="url(#nfade)"/></mask>
+    <clipPath id="nr"><rect width="880" height="150" rx="12"/></clipPath>
   </defs>
-  <rect class="bg" width="880" height="150" rx="12"/>
-  <rect width="880" height="150" rx="12" fill="url(#grid)" mask="url(#m)"/>
-  <rect class="ghost" x="52.5" y="86.5" width="15" height="15" rx="3"/>
-  <rect class="blk b0" x="52" y="86" width="16" height="16" rx="3"/>
-  <rect class="ghost" x="73.5" y="86.5" width="15" height="15" rx="3"/>
-  <rect class="blk b1" x="73" y="86" width="16" height="16" rx="3"/>
-  <rect class="ghost" x="94.5" y="86.5" width="15" height="15" rx="3"/>
-  <rect class="blk b2" x="94" y="86" width="16" height="16" rx="3"/>
-  <rect class="ghost" x="52.5" y="65.5" width="15" height="15" rx="3"/>
-  <rect class="blk b3" x="52" y="65" width="16" height="16" rx="3"/>
-  <rect class="ghost" x="73.5" y="65.5" width="15" height="15" rx="3"/>
-  <rect class="blk b4" x="73" y="65" width="16" height="16" rx="3"/>
-  <rect class="ghost" x="94.5" y="65.5" width="15" height="15" rx="3"/>
-  <rect class="blk b5" x="94" y="65" width="16" height="16" rx="3"/>
-  <rect class="ghost" x="52.5" y="44.5" width="15" height="15" rx="3"/>
-  <rect class="blk b6" x="52" y="44" width="16" height="16" rx="3"/>
-  <rect class="ghost" x="73.5" y="44.5" width="15" height="15" rx="3"/>
-  <rect class="blk b7" x="73" y="44" width="16" height="16" rx="3"/>
-  <rect class="ghost" x="94.5" y="44.5" width="15" height="15" rx="3"/>
-  <rect class="blk b8" x="94" y="44" width="16" height="16" rx="3"/>
+  <g clip-path="url(#nr)">
+    <rect class="bg" width="880" height="150"/>
+    <rect width="880" height="150" fill="url(#ngrid)" mask="url(#nm)"/>
+  </g>
+  <defs><path id="heart" d="M2.5 0.0h2.5v2.5h-2.5zM5.0 0.0h2.5v2.5h-2.5zM10.0 0.0h2.5v2.5h-2.5zM12.5 0.0h2.5v2.5h-2.5zM0.0 2.5h2.5v2.5h-2.5zM2.5 2.5h2.5v2.5h-2.5zM5.0 2.5h2.5v2.5h-2.5zM7.5 2.5h2.5v2.5h-2.5zM10.0 2.5h2.5v2.5h-2.5zM12.5 2.5h2.5v2.5h-2.5zM15.0 2.5h2.5v2.5h-2.5zM0.0 5.0h2.5v2.5h-2.5zM2.5 5.0h2.5v2.5h-2.5zM5.0 5.0h2.5v2.5h-2.5zM7.5 5.0h2.5v2.5h-2.5zM10.0 5.0h2.5v2.5h-2.5zM12.5 5.0h2.5v2.5h-2.5zM15.0 5.0h2.5v2.5h-2.5zM2.5 7.5h2.5v2.5h-2.5zM5.0 7.5h2.5v2.5h-2.5zM7.5 7.5h2.5v2.5h-2.5zM10.0 7.5h2.5v2.5h-2.5zM12.5 7.5h2.5v2.5h-2.5zM5.0 10.0h2.5v2.5h-2.5zM7.5 10.0h2.5v2.5h-2.5zM10.0 10.0h2.5v2.5h-2.5zM7.5 12.5h2.5v2.5h-2.5z"/></defs>
+  <g opacity="0.35" class="muted"><use href="#heart" x="50" y="88" opacity="0.35"/><use href="#heart" x="72" y="88" opacity="0.35"/><use href="#heart" x="94" y="88" opacity="0.35"/><use href="#heart" x="50" y="66" opacity="0.35"/><use href="#heart" x="72" y="66" opacity="0.35"/><use href="#heart" x="94" y="66" opacity="0.35"/><use href="#heart" x="50" y="44" opacity="0.35"/><use href="#heart" x="72" y="44" opacity="0.35"/><use href="#heart" x="94" y="44" opacity="0.35"/></g>
+  <use href="#heart" class="h h0 a1" x="50" y="88"/>
+  <use href="#heart" class="h h1 a2" x="72" y="88"/>
+  <use href="#heart" class="h h2 a1" x="94" y="88"/>
+  <use href="#heart" class="h h3 a2" x="50" y="66"/>
+  <use href="#heart" class="h h4 a1" x="72" y="66"/>
+  <use href="#heart" class="h h5 a2" x="94" y="66"/>
+  <use href="#heart" class="h h6 a1" x="50" y="44"/>
+  <use href="#heart" class="h h7 a2" x="72" y="44"/>
+  <use href="#heart" class="h h8 a1" x="94" y="44"/>
   <line class="stroke" x1="136" y1="40" x2="136" y2="110"/>
-  <text x="160" y="50" font-size="13" class="muted">currently building</text>
-  <text x="160" y="84" font-size="26" font-weight="600" class="fg">Call Me Maybe</text>
-  <text x="160" y="112" font-size="14" class="muted">an LLM-based project</text>
-  <circle class="live" cx="824" cy="50" r="4"/>
+  <text x="160" y="50" font-size="13" class="muted">currently working on</text>
+  <text x="160" y="84" font-size="26" font-weight="600" class="fg">call me maybe</text>
+  <text x="160" y="112" font-size="14" class="muted">an llm-based project</text>
+  <circle class="a2 live" cx="824" cy="50" r="4"/>
   <text x="812" y="54.5" font-size="12" class="muted" text-anchor="end">in progress</text>
-
 </svg>
