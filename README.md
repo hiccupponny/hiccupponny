@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Nancy">
+  <img src="assets/header.svg" width="100%" alt="software engineering student, currently focused on c and python">
 </p>
 
 <p align="center">
