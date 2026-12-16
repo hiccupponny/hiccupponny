@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 150" width="880" height="150" role="img" aria-label="Currently building: Call Me Maybe">
+  <style>
+    .bg { fill:#f6f7f9; }
+    .dot { fill:#cfd4db; }
+    .stroke { fill:none; stroke:#dde1e6; stroke-width:1; }
+    .cell { fill:#ffffff; stroke:#dde1e6; stroke-width:1; }
+    text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .muted { fill:#6a737d; }
+    .fg { fill:#1b1f24; }
+    .accent { fill:#3d8b6e; }
+
+    .blk { fill:#3d8b6e; transform-box: fill-box; transform-origin: center; }
+    .ghost { fill:none; stroke:#cfd4db; stroke-width:1; stroke-dasharray:2 2; }
+    .live { fill:#3d8b6e; animation: pulse 1.6s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity:.25; } }
+    @keyframes b0 { 0%,4% { opacity:0; transform:translateY(-10px); } 9%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .b0 { animation: b0 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:1; }
+    @keyframes b1 { 0%,10% { opacity:0; transform:translateY(-10px); } 15%,82% { opacity:0.7; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .b1 { animation: b1 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:0.7; }
+    @keyframes b2 { 0%,16% { opacity:0; transform:translateY(-10px); } 21%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .b2 { animation: b2 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:1; }
+    @keyframes b3 { 0%,22% { opacity:0; transform:translateY(-10px); } 27%,82% { opacity:0.7; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .b3 { animation: b3 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:0.7; }
+    @keyframes b4 { 0%,28% { opacity:0; transform:translateY(-10px); } 33%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .b4 { animation: b4 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:1; }
+    @keyframes b5 { 0%,34% { opacity:0; transform:translateY(-10px); } 39%,82% { opacity:0.7; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .b5 { animation: b5 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:0.7; }
+    @keyframes b6 { 0%,40% { opacity:0; transform:translateY(-10px); } 45%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .b6 { animation: b6 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:1; }
+    @keyframes b7 { 0%,46% { opacity:0; transform:translateY(-10px); } 51%,82% { opacity:0.7; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .b7 { animation: b7 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:0.7; }
+    @keyframes b8 { 0%,52% { opacity:0; transform:translateY(-10px); } 57%,82% { opacity:1; transform:translateY(0); } 92%,100% { opacity:0; transform:translateY(0); } }
+    .b8 { animation: b8 4.2s cubic-bezier(.2,.7,.3,1) infinite; opacity:1; }
+
+    @media (prefers-color-scheme: dark) {
+      .bg { fill:#0d1117; }
+      .dot { fill:#262c35; }
+      .stroke { stroke:#30363d; }
+      .cell { fill:#161b22; stroke:#30363d; }
+      .muted { fill:#7d8590; }
+      .fg { fill:#e6edf3; }
+      .accent { fill:#5fbf97; }
+
+      .blk, .live { fill:#5fbf97; }
+      .ghost { stroke:#3a414b; }
+
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle class="dot" cx="1.5" cy="1.5" r="1.2"/></pattern>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.6" stop-color="#fff" stop-opacity="0.1"/><stop offset="1" stop-color="#fff" stop-opacity="0.9"/></linearGradient>
+    <mask id="m"><rect width="880" height="150" fill="url(#fade)"/></mask>
+  </defs>
+  <rect class="bg" width="880" height="150" rx="12"/>
+  <rect width="880" height="150" rx="12" fill="url(#grid)" mask="url(#m)"/>
+  <rect class="ghost" x="52.5" y="86.5" width="15" height="15" rx="3"/>
+  <rect class="blk b0" x="52" y="86" width="16" height="16" rx="3"/>
+  <rect class="ghost" x="73.5" y="86.5" width="15" height="15" rx="3"/>
+  <rect class="blk b1" x="73" y="86" width="16" height="16" rx="3"/>
+  <rect class="ghost" x="94.5" y="86.5" width="15" height="15" rx="3"/>
+  <rect class="blk b2" x="94" y="86" width="16" height="16" rx="3"/>
+  <rect class="ghost" x="52.5" y="65.5" width="15" height="15" rx="3"/>
+  <rect class="blk b3" x="52" y="65" width="16" height="16" rx="3"/>
+  <rect class="ghost" x="73.5" y="65.5" width="15" height="15" rx="3"/>
+  <rect class="blk b4" x="73" y="65" width="16" height="16" rx="3"/>
+  <rect class="ghost" x="94.5" y="65.5" width="15" height="15" rx="3"/>
+  <rect class="blk b5" x="94" y="65" width="16" height="16" rx="3"/>
+  <rect class="ghost" x="52.5" y="44.5" width="15" height="15" rx="3"/>
+  <rect class="blk b6" x="52" y="44" width="16" height="16" rx="3"/>
+  <rect class="ghost" x="73.5" y="44.5" width="15" height="15" rx="3"/>
+  <rect class="blk b7" x="73" y="44" width="16" height="16" rx="3"/>
+  <rect class="ghost" x="94.5" y="44.5" width="15" height="15" rx="3"/>
+  <rect class="blk b8" x="94" y="44" width="16" height="16" rx="3"/>
+  <line class="stroke" x1="136" y1="40" x2="136" y2="110"/>
+  <text x="160" y="50" font-size="13" class="muted">currently building</text>
+  <text x="160" y="84" font-size="26" font-weight="600" class="fg">Call Me Maybe</text>
+  <text x="160" y="112" font-size="14" class="muted">an LLM-based project</text>
+  <circle class="live" cx="824" cy="50" r="4"/>
+  <text x="812" y="54.5" font-size="12" class="muted" text-anchor="end">in progress</text>
+
+</svg>
