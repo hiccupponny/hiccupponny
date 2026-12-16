@@ -2,11 +2,11 @@
   <img src="assets/header.svg" width="100%" alt="hiccupponny">
 </p>
 
-Software engineering student at [Codam](https://www.codam.nl).  
+Software engineering student at [Codam].  
 Currently focused on C and Python.
 
 <p align="center">
-  <img src="assets/now.svg" width="100%" alt="Currently building: Call Me Maybe — an LLM-based project">
+  <img src="assets/now.svg" width="100%" alt="Currently working on: Call Me Maybe — an LLM-based project">
 </p>
 
 <p align="center">
