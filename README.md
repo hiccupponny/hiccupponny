@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="hiccupponny">
+  <img src="assets/header.svg" width="100%" alt="Nancy">
 </p>
 
 Software engineering student at [Codam].  
